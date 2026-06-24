@@ -1,0 +1,1246 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mật Mã Tự Do — Affiliate x AI | AI Tinh Gọn</title>
+  <meta name="description" content="5 Cánh Cửa Định Mệnh — Làm Chủ Hệ Thống Affiliate x AI. Ebook hướng dẫn xây dựng hệ thống affiliate bền vững với sức mạnh AI." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,400&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --gold: #D4A853;
+      --gold-light: #F0C97A;
+      --gold-dark: #A8823F;
+      --bg: #0A0A0F;
+      --bg2: #111118;
+      --bg3: #1A1A24;
+      --bg4: #22222F;
+      --text: #F0EDE6;
+      --text2: #B0ABA0;
+      --text3: #706C63;
+      --red: #E84545;
+      --green: #2ECC71;
+      --border: rgba(212,168,83,0.2);
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Be Vietnam Pro', sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    /* ── SCROLLBAR ── */
+    ::-webkit-scrollbar { width: 6px; }
+    ::-webkit-scrollbar-track { background: var(--bg2); }
+    ::-webkit-scrollbar-thumb { background: var(--gold-dark); border-radius: 3px; }
+
+    /* ── NAV ── */
+    nav {
+      position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+      background: rgba(10,10,15,0.92);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+      padding: 0 5%;
+      display: flex; align-items: center; justify-content: space-between;
+      height: 64px;
+    }
+    .nav-logo {
+      font-size: 1.1rem; font-weight: 800;
+      background: linear-gradient(135deg, var(--gold), var(--gold-light));
+      -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+      letter-spacing: 0.5px;
+    }
+    .nav-links { display: flex; gap: 28px; align-items: center; }
+    .nav-links a {
+      color: var(--text2); text-decoration: none; font-size: 0.9rem;
+      font-weight: 500; transition: color 0.2s;
+    }
+    .nav-links a:hover { color: var(--gold); }
+    .nav-cta {
+      background: linear-gradient(135deg, var(--gold), var(--gold-dark));
+      color: #000 !important; padding: 8px 20px; border-radius: 6px;
+      font-weight: 700 !important; font-size: 0.85rem !important;
+      transition: opacity 0.2s !important;
+    }
+    .nav-cta:hover { opacity: 0.85; color: #000 !important; }
+
+    /* ── HERO ── */
+    .hero {
+      min-height: 100vh;
+      padding: 120px 5% 80px;
+      display: flex; align-items: center; justify-content: center;
+      text-align: center;
+      background:
+        radial-gradient(ellipse 60% 50% at 50% 0%, rgba(212,168,83,0.12) 0%, transparent 70%),
+        var(--bg);
+      position: relative; overflow: hidden;
+    }
+    .hero::before {
+      content: ''; position: absolute; inset: 0;
+      background-image:
+        radial-gradient(circle at 20% 80%, rgba(212,168,83,0.05) 0%, transparent 50%),
+        radial-gradient(circle at 80% 20%, rgba(212,168,83,0.05) 0%, transparent 50%);
+    }
+    .hero-inner { position: relative; max-width: 820px; margin: 0 auto; }
+    .hero-badge {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: rgba(212,168,83,0.1); border: 1px solid var(--border);
+      padding: 6px 16px; border-radius: 100px;
+      font-size: 0.8rem; color: var(--gold); font-weight: 600;
+      margin-bottom: 28px; letter-spacing: 1px; text-transform: uppercase;
+    }
+    .hero h1 {
+      font-size: clamp(2.4rem, 5vw, 4rem);
+      font-weight: 900; line-height: 1.15;
+      margin-bottom: 16px;
+    }
+    .hero h1 .accent {
+      background: linear-gradient(135deg, var(--gold), var(--gold-light));
+      -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+    }
+    .hero-sub {
+      font-size: clamp(1rem, 2.5vw, 1.35rem);
+      color: var(--text2); margin-bottom: 12px; font-weight: 400;
+    }
+    .hero-sub strong { color: var(--text); font-weight: 700; }
+    .hero-tagline {
+      font-size: clamp(1.1rem, 2.5vw, 1.5rem);
+      font-weight: 700; color: var(--gold-light); margin-bottom: 40px;
+    }
+
+    /* Book mockup */
+    .book-wrap {
+      margin: 48px auto;
+      display: flex; justify-content: center; align-items: flex-end;
+      gap: 20px; perspective: 1000px;
+    }
+    .book-main {
+      width: 220px; height: 300px;
+      background: linear-gradient(145deg, #1A1A2E 0%, #16213E 40%, #0F3460 100%);
+      border-radius: 4px 12px 12px 4px;
+      box-shadow: -6px 6px 0 #0a0a15, 0 20px 60px rgba(0,0,0,0.8), 0 0 40px rgba(212,168,83,0.15);
+      display: flex; flex-direction: column;
+      align-items: center; justify-content: center;
+      padding: 24px 20px; text-align: center;
+      transform: rotateY(-8deg);
+      position: relative; overflow: hidden;
+    }
+    .book-main::before {
+      content: ''; position: absolute; left: 0; top: 0; bottom: 0; width: 6px;
+      background: linear-gradient(180deg, #0a0a15 0%, #1a1a2e 50%, #0a0a15 100%);
+    }
+    .book-main::after {
+      content: ''; position: absolute;
+      top: -50%; left: -50%; width: 200%; height: 200%;
+      background: radial-gradient(circle at 60% 30%, rgba(212,168,83,0.08) 0%, transparent 60%);
+    }
+    .book-star {
+      font-size: 1.5rem; margin-bottom: 8px; position: relative; z-index: 1;
+    }
+    .book-title-text {
+      font-size: 1.2rem; font-weight: 900; line-height: 1.2;
+      background: linear-gradient(135deg, var(--gold), var(--gold-light));
+      -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+      position: relative; z-index: 1; margin-bottom: 8px;
+    }
+    .book-subtitle-text {
+      font-size: 0.65rem; color: rgba(240,201,122,0.7); font-weight: 500;
+      letter-spacing: 1.5px; text-transform: uppercase;
+      position: relative; z-index: 1; margin-bottom: 16px;
+    }
+    .book-divider {
+      width: 40px; height: 1px; background: var(--gold); margin: 0 auto 16px;
+      position: relative; z-index: 1;
+    }
+    .book-author-name {
+      font-size: 0.75rem; color: var(--text2); font-weight: 600;
+      position: relative; z-index: 1; letter-spacing: 0.5px;
+    }
+    .book-side {
+      width: 160px; height: 240px;
+      background: linear-gradient(145deg, #0D0D1A 0%, #1A1A30 100%);
+      border-radius: 4px 10px 10px 4px;
+      box-shadow: -4px 4px 0 #080810, 0 15px 40px rgba(0,0,0,0.6);
+      display: flex; flex-direction: column;
+      align-items: center; justify-content: center;
+      padding: 18px; opacity: 0.7;
+      transform: rotateY(-5deg) translateX(-10px);
+    }
+
+    .hero-actions {
+      display: flex; flex-wrap: wrap; gap: 14px;
+      justify-content: center; margin-bottom: 40px;
+    }
+    .btn-primary {
+      background: linear-gradient(135deg, var(--gold), var(--gold-dark));
+      color: #000; font-weight: 800; font-size: 1rem;
+      padding: 16px 40px; border-radius: 8px; border: none; cursor: pointer;
+      transition: transform 0.2s, box-shadow 0.2s;
+      box-shadow: 0 4px 24px rgba(212,168,83,0.35);
+      letter-spacing: 0.3px;
+    }
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 32px rgba(212,168,83,0.5);
+    }
+    .btn-secondary {
+      background: transparent; color: var(--text);
+      font-weight: 600; font-size: 1rem;
+      padding: 15px 32px; border-radius: 8px;
+      border: 1.5px solid rgba(240,237,230,0.2); cursor: pointer;
+      transition: border-color 0.2s, color 0.2s;
+    }
+    .btn-secondary:hover { border-color: var(--gold); color: var(--gold); }
+
+    .hero-guarantee {
+      font-size: 0.82rem; color: var(--text3);
+      display: flex; align-items: center; gap: 6px; justify-content: center;
+    }
+    .hero-guarantee span { color: var(--green); }
+
+    /* ── SECTION COMMON ── */
+    section { padding: 90px 5%; }
+    .section-label {
+      font-size: 0.75rem; font-weight: 700; letter-spacing: 3px;
+      text-transform: uppercase; color: var(--gold);
+      margin-bottom: 12px; display: block;
+    }
+    .section-title {
+      font-size: clamp(1.6rem, 3.5vw, 2.5rem);
+      font-weight: 800; line-height: 1.2; margin-bottom: 16px;
+    }
+    .section-desc {
+      font-size: 1rem; color: var(--text2); max-width: 560px; line-height: 1.75;
+    }
+    .section-title .accent {
+      background: linear-gradient(135deg, var(--gold), var(--gold-light));
+      -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+    }
+    .center { text-align: center; }
+    .center .section-desc { margin: 0 auto; }
+
+    /* ── AUTHOR ── */
+    .author-section { background: var(--bg2); }
+    .author-inner {
+      max-width: 1100px; margin: 0 auto;
+      display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: center;
+    }
+    .author-photo-wrap {
+      display: flex; justify-content: center;
+    }
+    .author-avatar {
+      width: 280px; height: 340px; border-radius: 16px;
+      border: 3px solid var(--border);
+      overflow: hidden;
+      box-shadow: 0 0 60px rgba(212,168,83,0.18), 0 20px 50px rgba(0,0,0,0.5);
+      position: relative;
+    }
+    .author-avatar img {
+      width: 100%; height: 100%; object-fit: cover; object-position: center top;
+      display: block;
+    }
+    .author-avatar-fallback {
+      width: 100%; height: 100%;
+      background: linear-gradient(135deg, var(--bg3), var(--bg4));
+      display: flex; align-items: center; justify-content: center;
+      font-size: 5rem;
+    }
+    .author-name {
+      font-size: 1.9rem; font-weight: 800; margin-bottom: 4px;
+    }
+    .author-role {
+      font-size: 0.9rem; color: var(--gold); font-weight: 600;
+      margin-bottom: 20px; letter-spacing: 0.5px;
+    }
+    .author-bio {
+      color: var(--text2); line-height: 1.8; margin-bottom: 24px;
+      font-size: 0.95rem;
+    }
+    .ai-logos {
+      display: flex; flex-wrap: wrap; gap: 10px; margin-top: 24px;
+    }
+    .ai-logo-chip {
+      background: var(--bg3); border: 1px solid var(--border);
+      padding: 5px 14px; border-radius: 100px;
+      font-size: 0.78rem; color: var(--text2); font-weight: 500;
+    }
+    .author-stats {
+      display: flex; gap: 32px; margin-top: 28px;
+    }
+    .stat { text-align: left; }
+    .stat-num {
+      font-size: 1.8rem; font-weight: 900;
+      background: linear-gradient(135deg, var(--gold), var(--gold-light));
+      -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+    }
+    .stat-label { font-size: 0.8rem; color: var(--text3); }
+
+    /* ── PROBLEM ── */
+    .problem-section { background: var(--bg); }
+    .problem-grid {
+      display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px;
+      max-width: 1000px; margin: 48px auto 48px;
+    }
+    .problem-card {
+      background: var(--bg2); border: 1px solid rgba(232,69,69,0.2);
+      border-radius: 16px; padding: 28px 24px; text-align: center;
+    }
+    .problem-icon { font-size: 2.2rem; margin-bottom: 14px; display: block; }
+    .problem-card h3 { font-size: 1rem; font-weight: 700; margin-bottom: 8px; }
+    .problem-card p { font-size: 0.875rem; color: var(--text2); line-height: 1.6; }
+    .problem-quote {
+      max-width: 700px; margin: 0 auto;
+      background: var(--bg3); border-left: 3px solid var(--gold);
+      padding: 24px 28px; border-radius: 0 12px 12px 0;
+      font-size: 1.05rem; line-height: 1.75; color: var(--text2);
+    }
+    .problem-quote em { color: var(--text); font-style: normal; font-weight: 700; }
+
+    /* ── CHAPTERS ── */
+    .chapters-section { background: var(--bg2); }
+    .chapters-grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 20px; max-width: 1100px; margin: 48px auto 0;
+    }
+    .chapter-card {
+      background: var(--bg3); border: 1px solid var(--border);
+      border-radius: 16px; padding: 28px; position: relative;
+      transition: transform 0.2s, border-color 0.2s;
+      overflow: hidden;
+    }
+    .chapter-card::before {
+      content: ''; position: absolute; top: 0; left: 0; right: 0; height: 2px;
+      background: linear-gradient(90deg, var(--gold), transparent);
+    }
+    .chapter-card:hover { transform: translateY(-4px); border-color: var(--gold); }
+    .chapter-num {
+      font-size: 2.8rem; font-weight: 900; opacity: 0.12;
+      position: absolute; top: 16px; right: 20px;
+      background: linear-gradient(135deg, var(--gold), var(--gold-light));
+      -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+      line-height: 1;
+    }
+    .chapter-label {
+      font-size: 0.7rem; color: var(--gold); font-weight: 700;
+      letter-spacing: 2px; text-transform: uppercase; margin-bottom: 10px;
+    }
+    .chapter-title { font-size: 1.1rem; font-weight: 700; margin-bottom: 10px; }
+    .chapter-desc { font-size: 0.875rem; color: var(--text2); line-height: 1.65; }
+
+    /* ── TESTIMONIALS ── */
+    .testimonials-section { background: var(--bg); }
+    .testimonials-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 20px; max-width: 1100px; margin: 48px auto 0;
+    }
+    .testi-card {
+      background: var(--bg2); border: 1px solid rgba(212,168,83,0.12);
+      border-radius: 16px; padding: 24px;
+      transition: border-color 0.2s;
+    }
+    .testi-card:hover { border-color: var(--border); }
+    .testi-stars { color: var(--gold); font-size: 0.85rem; margin-bottom: 12px; letter-spacing: 2px; }
+    .testi-text {
+      font-size: 0.9rem; color: var(--text2); line-height: 1.7;
+      margin-bottom: 16px; font-style: italic;
+    }
+    .testi-author { display: flex; align-items: center; gap: 10px; }
+    .testi-avatar {
+      width: 38px; height: 38px; border-radius: 50%;
+      background: linear-gradient(135deg, var(--bg3), var(--bg4));
+      border: 1.5px solid var(--border);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 1rem; flex-shrink: 0;
+    }
+    .testi-name { font-size: 0.85rem; font-weight: 700; }
+    .testi-role { font-size: 0.75rem; color: var(--text3); }
+
+    /* ── BONUSES ── */
+    .bonuses-section { background: var(--bg2); }
+    .bonus-total {
+      text-align: center; margin-bottom: 16px;
+      font-size: 0.9rem; color: var(--text2);
+    }
+    .bonus-total strong {
+      background: linear-gradient(135deg, var(--gold), var(--gold-light));
+      -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+      font-size: 1.4rem; font-weight: 900;
+    }
+    .bonuses-list {
+      max-width: 760px; margin: 40px auto 0;
+      display: flex; flex-direction: column; gap: 14px;
+    }
+    .bonus-item {
+      background: var(--bg3); border: 1px solid var(--border);
+      border-radius: 12px; padding: 20px 24px;
+      display: flex; align-items: center; gap: 18px;
+      transition: border-color 0.2s;
+    }
+    .bonus-item:hover { border-color: var(--gold); }
+    .bonus-num {
+      width: 40px; height: 40px; border-radius: 50%;
+      background: linear-gradient(135deg, var(--gold), var(--gold-dark));
+      display: flex; align-items: center; justify-content: center;
+      font-size: 0.85rem; font-weight: 900; color: #000; flex-shrink: 0;
+    }
+    .bonus-info { flex: 1; }
+    .bonus-name { font-size: 0.95rem; font-weight: 700; margin-bottom: 3px; }
+    .bonus-desc { font-size: 0.82rem; color: var(--text2); }
+    .bonus-value { text-align: right; flex-shrink: 0; }
+    .bonus-original { font-size: 0.78rem; color: var(--text3); text-decoration: line-through; }
+    .bonus-free { font-size: 0.85rem; font-weight: 800; color: var(--green); }
+
+    /* ── PRICING ── */
+    .pricing-section { background: var(--bg); }
+    .pricing-card {
+      max-width: 520px; margin: 48px auto 0;
+      background: var(--bg2);
+      border: 1px solid var(--border);
+      border-radius: 20px; padding: 44px 40px;
+      text-align: center; position: relative; overflow: hidden;
+    }
+    .pricing-card::before {
+      content: ''; position: absolute;
+      top: -80px; left: 50%; transform: translateX(-50%);
+      width: 300px; height: 300px;
+      background: radial-gradient(circle, rgba(212,168,83,0.08) 0%, transparent 70%);
+    }
+    .pricing-badge {
+      display: inline-flex; align-items: center; gap: 6px;
+      background: rgba(212,168,83,0.1); border: 1px solid var(--border);
+      padding: 5px 14px; border-radius: 100px;
+      font-size: 0.75rem; color: var(--gold); font-weight: 700;
+      letter-spacing: 1px; text-transform: uppercase;
+      margin-bottom: 20px;
+    }
+    .pricing-product { font-size: 1rem; color: var(--text2); margin-bottom: 6px; }
+    .pricing-name { font-size: 1.5rem; font-weight: 800; margin-bottom: 28px; }
+    .pricing-amount {
+      display: flex; align-items: baseline; justify-content: center;
+      gap: 12px; margin-bottom: 8px;
+    }
+    .pricing-current {
+      font-size: 3rem; font-weight: 900;
+      background: linear-gradient(135deg, var(--gold), var(--gold-light));
+      -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+    }
+    .pricing-original {
+      font-size: 1.1rem; color: var(--text3); text-decoration: line-through;
+    }
+    .pricing-save {
+      font-size: 0.8rem; color: var(--green); font-weight: 700;
+      margin-bottom: 28px;
+    }
+    .pricing-includes {
+      background: var(--bg3); border-radius: 10px;
+      padding: 18px 20px; margin-bottom: 24px; text-align: left;
+    }
+    .pricing-includes p {
+      font-size: 0.85rem; color: var(--text2); padding: 5px 0;
+      display: flex; align-items: center; gap: 8px;
+    }
+    .pricing-includes p::before {
+      content: '✓'; color: var(--green); font-weight: 700; flex-shrink: 0;
+    }
+    .pricing-cta {
+      width: 100%; padding: 18px; font-size: 1.05rem; margin-bottom: 16px;
+    }
+    .pricing-guarantee {
+      font-size: 0.8rem; color: var(--text3);
+      display: flex; align-items: center; justify-content: center; gap: 6px;
+    }
+    .pricing-guarantee span { color: var(--green); }
+
+    /* ── FAQ ── */
+    .faq-section { background: var(--bg2); }
+    .faq-list {
+      max-width: 760px; margin: 48px auto 0;
+      display: flex; flex-direction: column; gap: 12px;
+    }
+    .faq-item {
+      background: var(--bg3); border: 1px solid var(--border); border-radius: 12px;
+      overflow: hidden; transition: border-color 0.2s;
+    }
+    .faq-item.open { border-color: var(--gold); }
+    .faq-q {
+      padding: 20px 24px; cursor: pointer;
+      display: flex; align-items: center; justify-content: space-between;
+      font-weight: 600; font-size: 0.95rem; user-select: none;
+    }
+    .faq-q:hover { color: var(--gold); }
+    .faq-icon {
+      width: 24px; height: 24px; border-radius: 50%;
+      background: var(--bg4); display: flex; align-items: center; justify-content: center;
+      font-size: 1rem; color: var(--gold); flex-shrink: 0;
+      transition: transform 0.3s;
+    }
+    .faq-item.open .faq-icon { transform: rotate(45deg); }
+    .faq-a {
+      max-height: 0; overflow: hidden;
+      transition: max-height 0.4s ease, padding 0.3s;
+      font-size: 0.9rem; color: var(--text2); line-height: 1.75;
+    }
+    .faq-item.open .faq-a { max-height: 300px; padding: 0 24px 20px; }
+
+    /* ── FINAL CTA ── */
+    .cta-section {
+      background:
+        radial-gradient(ellipse 80% 60% at 50% 100%, rgba(212,168,83,0.1) 0%, transparent 70%),
+        var(--bg);
+      text-align: center; padding: 100px 5%;
+    }
+    .cta-section .section-title { font-size: clamp(1.8rem, 4vw, 2.8rem); margin-bottom: 16px; }
+    .cta-section .section-desc { margin: 0 auto 36px; max-width: 580px; font-size: 1rem; }
+    .cta-actions {
+      display: flex; flex-wrap: wrap; gap: 14px; justify-content: center;
+    }
+
+    /* ── FOOTER ── */
+    footer {
+      background: var(--bg2);
+      border-top: 1px solid var(--border);
+      padding: 40px 5%; text-align: center;
+    }
+    .footer-logo {
+      font-size: 1.1rem; font-weight: 800; margin-bottom: 8px;
+      background: linear-gradient(135deg, var(--gold), var(--gold-light));
+      -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+    }
+    .footer-links { display: flex; gap: 24px; justify-content: center; flex-wrap: wrap; margin: 14px 0; }
+    .footer-links a {
+      color: var(--text3); text-decoration: none; font-size: 0.82rem;
+      transition: color 0.2s;
+    }
+    .footer-links a:hover { color: var(--gold); }
+    .footer-copy { font-size: 0.78rem; color: var(--text3); margin-top: 12px; }
+
+    /* ── MODAL ── */
+    .modal-overlay {
+      display: none; position: fixed; inset: 0; z-index: 200;
+      background: rgba(0,0,0,0.85); backdrop-filter: blur(6px);
+      align-items: center; justify-content: center; padding: 20px;
+    }
+    .modal-overlay.active { display: flex; }
+    .modal {
+      background: var(--bg2); border: 1px solid var(--border);
+      border-radius: 20px; padding: 40px;
+      max-width: 480px; width: 100%; position: relative;
+      max-height: 90vh; overflow-y: auto;
+    }
+    .modal-close {
+      position: absolute; top: 16px; right: 16px;
+      width: 32px; height: 32px; border-radius: 50%;
+      background: var(--bg3); border: 1px solid var(--border);
+      color: var(--text2); cursor: pointer; font-size: 1rem;
+      display: flex; align-items: center; justify-content: center;
+      transition: color 0.2s;
+    }
+    .modal-close:hover { color: var(--text); }
+    .modal h2 { font-size: 1.4rem; font-weight: 800; margin-bottom: 6px; }
+    .modal .modal-sub { font-size: 0.875rem; color: var(--text2); margin-bottom: 28px; }
+    .form-group { margin-bottom: 18px; }
+    .form-group label { font-size: 0.82rem; font-weight: 600; color: var(--text2); margin-bottom: 6px; display: block; }
+    .form-group input {
+      width: 100%; background: var(--bg3); border: 1px solid var(--border);
+      border-radius: 8px; padding: 12px 16px; color: var(--text);
+      font-family: inherit; font-size: 0.9rem;
+      transition: border-color 0.2s; outline: none;
+    }
+    .form-group input:focus { border-color: var(--gold); }
+    .form-group input::placeholder { color: var(--text3); }
+
+    .order-summary {
+      background: var(--bg3); border: 1px solid var(--border);
+      border-radius: 10px; padding: 18px; margin-bottom: 24px;
+    }
+    .order-row {
+      display: flex; justify-content: space-between; align-items: center;
+      font-size: 0.875rem; padding: 4px 0;
+    }
+    .order-row.total {
+      border-top: 1px solid var(--border); margin-top: 10px; padding-top: 10px;
+      font-weight: 700; font-size: 1rem;
+    }
+    .order-row.total .price {
+      font-size: 1.3rem; font-weight: 900;
+      background: linear-gradient(135deg, var(--gold), var(--gold-light));
+      -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+    }
+    .order-row .original { color: var(--text3); text-decoration: line-through; font-size: 0.8rem; }
+
+    /* QR Payment */
+    .payment-section { display: none; }
+    .payment-section.active { display: block; }
+    .qr-box {
+      background: #fff; border-radius: 12px; padding: 16px;
+      text-align: center; margin: 20px 0;
+    }
+    .qr-placeholder {
+      width: 180px; height: 180px; background: #f0f0f0;
+      margin: 0 auto; border-radius: 4px;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 0.75rem; color: #888; text-align: center;
+    }
+    .bank-info {
+      background: var(--bg3); border: 1px solid var(--border);
+      border-radius: 10px; padding: 16px; margin: 16px 0;
+    }
+    .bank-row {
+      display: flex; justify-content: space-between; align-items: center;
+      padding: 6px 0; font-size: 0.85rem;
+    }
+    .bank-label { color: var(--text2); }
+    .bank-value { font-weight: 600; }
+    .copy-btn {
+      background: var(--bg4); border: 1px solid var(--border);
+      color: var(--gold); font-size: 0.75rem; font-weight: 600;
+      padding: 3px 10px; border-radius: 4px; cursor: pointer;
+      transition: background 0.2s;
+    }
+    .copy-btn:hover { background: rgba(212,168,83,0.1); }
+    .payment-note {
+      font-size: 0.8rem; color: var(--text3); text-align: center;
+      line-height: 1.6; margin-top: 12px;
+    }
+
+    /* Success modal */
+    .success-modal { text-align: center; }
+    .success-icon { font-size: 4rem; margin-bottom: 16px; display: block; }
+    .success-modal h2 { margin-bottom: 8px; }
+    .success-modal p { font-size: 0.9rem; color: var(--text2); line-height: 1.7; margin-bottom: 20px; }
+
+    /* ── RESPONSIVE ── */
+    @media (max-width: 768px) {
+      nav { padding: 0 4%; }
+      .nav-links { gap: 16px; }
+      .nav-links a:not(.nav-cta) { display: none; }
+
+      section { padding: 70px 5%; }
+
+      .author-inner { grid-template-columns: 1fr; gap: 40px; text-align: center; }
+      .author-stats { justify-content: center; }
+
+      .problem-grid { grid-template-columns: 1fr; }
+
+      .book-wrap { gap: 10px; }
+      .book-main { width: 180px; height: 250px; }
+      .book-side { display: none; }
+
+      .modal { padding: 28px 20px; }
+    }
+
+    /* ── TOAST ── */
+    .toast {
+      position: fixed; bottom: 24px; right: 24px; z-index: 999;
+      background: var(--bg3); border: 1px solid var(--border);
+      padding: 12px 20px; border-radius: 8px;
+      font-size: 0.85rem; color: var(--gold);
+      transform: translateY(80px); opacity: 0;
+      transition: all 0.3s; pointer-events: none;
+    }
+    .toast.show { transform: translateY(0); opacity: 1; }
+
+    /* ── SCROLL REVEAL ── */
+    .reveal { opacity: 0; transform: translateY(24px); transition: all 0.6s ease; }
+    .reveal.visible { opacity: 1; transform: translateY(0); }
+
+    /* Floating urgency bar */
+    .urgency-bar {
+      background: linear-gradient(90deg, rgba(212,168,83,0.15), rgba(212,168,83,0.08));
+      border-bottom: 1px solid var(--border);
+      text-align: center; padding: 10px 20px;
+      font-size: 0.82rem; color: var(--text2);
+      position: fixed; top: 0; left: 0; right: 0; z-index: 99;
+    }
+    .urgency-bar strong { color: var(--gold); }
+    body { padding-top: 104px; }
+    nav { top: 40px; }
+
+    @media (max-width: 600px) {
+      .urgency-bar { font-size: 0.72rem; padding: 8px 14px; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- Urgency Bar -->
+<div class="urgency-bar">
+  🔥 Giá ra mắt <strong>686.000đ</strong> — Chỉ còn hiệu lực trong thời gian giới hạn · <strong>Tặng kèm 5 Bonus trị giá 2.681.000đ</strong>
+</div>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-logo">✦ AI TINH GỌN</div>
+  <div class="nav-links">
+    <a href="#chapters">Nội Dung</a>
+    <a href="#bonuses">Bonus</a>
+    <a href="#pricing">Giá</a>
+    <a href="#faq">FAQ</a>
+    <a href="#pricing" class="nav-cta" onclick="openOrder(event)">Mở Khóa Ngay</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-inner">
+    <div class="hero-badge">✦ Ebook · Ra mắt 2026</div>
+    <h1>
+      <span class="accent">Mật Mã Tự Do</span><br/>
+      Affiliate x AI
+    </h1>
+    <p class="hero-sub"><strong>5 Cánh Cửa Định Mệnh</strong> — Làm Chủ Hệ Thống Affiliate</p>
+    <p class="hero-tagline">Mở Ra Cánh Cửa Tự Do Tài Chính</p>
+
+    <div class="book-wrap">
+      <div class="book-side">
+        <div class="book-title-text" style="font-size:0.9rem;">Mật Mã<br/>Tự Do</div>
+        <div class="book-subtitle-text">Affiliate AI</div>
+      </div>
+      <div class="book-main">
+        <div class="book-star">✦</div>
+        <div class="book-title-text">MẬT MÃ<br/>TỰ DO</div>
+        <div class="book-subtitle-text">AFFILIATE × AI</div>
+        <div class="book-divider"></div>
+        <div class="book-author-name">VÕ MINH THƠ</div>
+      </div>
+    </div>
+
+    <div class="hero-actions">
+      <button class="btn-primary" onclick="openOrder(event)">🔓 Mở Khóa Ngay — 686.000đ</button>
+      <button class="btn-secondary" onclick="document.getElementById('chapters').scrollIntoView({behavior:'smooth'})">Đọc Thử Miễn Phí →</button>
+    </div>
+    <p class="hero-guarantee"><span>🛡️</span> Hoàn tiền 100% trong 7 ngày · Không cần lý do</p>
+  </div>
+</section>
+
+<!-- AUTHOR -->
+<section class="author-section" id="author">
+  <div class="author-inner">
+    <div class="author-photo-wrap reveal">
+      <div class="author-avatar">
+        <img src="author.jpg" alt="VÕ MINH THƠ" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" />
+        <div class="author-avatar-fallback" style="display:none">🧑‍💻</div>
+      </div>
+    </div>
+    <div class="reveal">
+      <span class="section-label">Tác Giả</span>
+      <div class="author-name">VÕ MINH THƠ</div>
+      <div class="author-role">Nhà Sáng Lập · AI Tinh Gọn</div>
+      <p class="author-bio">
+        Võ Minh Thơ đã trải qua nhiều lần thất bại trước khi tìm ra đúng hệ thống. Từ những cú ngã đau thực tế trong affiliate marketing, anh xây dựng được một mô hình bền vững kết hợp với sức mạnh của AI — và ghi lại toàn bộ trong cuốn sách này.
+      </p>
+      <p class="author-bio">
+        Không phải lý thuyết suông. Đây là những bài học xương máu từ thực chiến.
+      </p>
+      <div class="ai-logos">
+        <span class="ai-logo-chip">Claude AI</span>
+        <span class="ai-logo-chip">ChatGPT</span>
+        <span class="ai-logo-chip">Gemini</span>
+        <span class="ai-logo-chip">Higgsfield</span>
+        <span class="ai-logo-chip">TopView AI</span>
+        <span class="ai-logo-chip">Midjourney</span>
+        <span class="ai-logo-chip">Runway</span>
+        <span class="ai-logo-chip">ElevenLabs</span>
+      </div>
+      <div class="author-stats">
+        <div class="stat">
+          <div class="stat-num">5+</div>
+          <div class="stat-label">Năm kinh nghiệm</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">10+</div>
+          <div class="stat-label">Nền tảng AI</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">1,000+</div>
+          <div class="stat-label">Người đọc</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROBLEM -->
+<section class="problem-section" id="problem">
+  <div class="center reveal">
+    <span class="section-label">Vấn Đề</span>
+    <h2 class="section-title">Bạn đang <span class="accent">mắc kẹt</span> ở đây không?</h2>
+  </div>
+  <div class="problem-grid reveal">
+    <div class="problem-card">
+      <span class="problem-icon">😤</span>
+      <h3>Làm Affiliate Mãi Không Ra Đơn</h3>
+      <p>Chạy quảng cáo, đăng content liên tục nhưng tỷ lệ chuyển đổi gần như bằng 0.</p>
+    </div>
+    <div class="problem-card">
+      <span class="problem-icon">🤖</span>
+      <h3>Dùng AI Nhưng Không Hiệu Quả</h3>
+      <p>Biết AI có thể hỗ trợ nhưng không biết cách kết hợp đúng vào quy trình bán hàng.</p>
+    </div>
+    <div class="problem-card">
+      <span class="problem-icon">⏱️</span>
+      <h3>Tốn Thời Gian, Thu Về Ít Tiền</h3>
+      <p>Làm thủ công 100% — không có hệ thống, không có đòn bẩy, thu nhập không ổn định.</p>
+    </div>
+  </div>
+  <div class="problem-quote reveal">
+    "Vấn đề không phải bạn chưa đủ cố gắng.<br/>
+    Vấn đề là bạn chưa có <em>đúng hệ thống</em>."
+  </div>
+</section>
+
+<!-- CHAPTERS -->
+<section class="chapters-section" id="chapters">
+  <div class="center reveal">
+    <span class="section-label">Nội Dung Sách</span>
+    <h2 class="section-title"><span class="accent">5 Chương</span>, 5 Mật Mã</h2>
+    <p class="section-desc">Mỗi chương là một cánh cửa — mở ra một tầng hiểu biết mới về affiliate, AI và tự do tài chính.</p>
+  </div>
+  <div class="chapters-grid">
+    <div class="chapter-card reveal">
+      <div class="chapter-num">I</div>
+      <div class="chapter-label">Chương 1</div>
+      <div class="chapter-title">Ngựa Hoang Thích Khám Phá</div>
+      <p class="chapter-desc">Những bài học từ thất bại khi chọn sai sản phẩm, sai thị trường. Tại sao hầu hết mọi người không ra đơn dù cố gắng rất nhiều.</p>
+    </div>
+    <div class="chapter-card reveal">
+      <div class="chapter-num">II</div>
+      <div class="chapter-label">Chương 2</div>
+      <div class="chapter-title">Bản Đồ Traffic</div>
+      <p class="chapter-desc">Framework 5 bước để tạo ra dòng traffic chất lượng cao — hiểu đúng về nguồn khách hàng và cách AI tăng tốc từng bước.</p>
+    </div>
+    <div class="chapter-card reveal">
+      <div class="chapter-num">III</div>
+      <div class="chapter-label">Chương 3</div>
+      <div class="chapter-title">Kiêu Hãnh &amp; Cú Ngã Trượt Dài</div>
+      <p class="chapter-desc">Những bẫy tâm lý khi bắt đầu có doanh thu — tại sao nhiều người thành công sớm lại bị đào thải khỏi cuộc chơi.</p>
+    </div>
+    <div class="chapter-card reveal">
+      <div class="chapter-num">IV</div>
+      <div class="chapter-label">Chương 4</div>
+      <div class="chapter-title">Dòng Tiền Điều Khiển Traffic</div>
+      <p class="chapter-desc">Chiến lược phân bổ vốn thông minh — biết khi nào nên scale, khi nào nên dừng, và AI giúp tối ưu ra sao.</p>
+    </div>
+    <div class="chapter-card reveal" style="grid-column: span 1;">
+      <div class="chapter-num">V</div>
+      <div class="chapter-label">Chương 5</div>
+      <div class="chapter-title">Cuộc Chơi Của System</div>
+      <p class="chapter-desc">Mô hình "solo empire" — một người vận hành hệ thống như một đội ngũ nhờ sức mạnh tổng hợp của AI và tự động hóa.</p>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials-section" id="testimonials">
+  <div class="center reveal">
+    <span class="section-label">Phản Hồi</span>
+    <h2 class="section-title">Họ đã áp dụng &amp; <span class="accent">chia sẻ</span></h2>
+  </div>
+  <div class="testimonials-grid">
+    <div class="testi-card reveal">
+      <div class="testi-stars">★★★★★</div>
+      <p class="testi-text">"Thấy mình đang đi đúng hướng sau khi đọc xong. Lần đầu tiên tôi hiểu tại sao mình không ra đơn — không phải do lười, mà do thiếu hệ thống."</p>
+      <div class="testi-author">
+        <div class="testi-avatar">👨</div>
+        <div><div class="testi-name">Nguyễn Nghĩa</div><div class="testi-role">Affiliate Marketer</div></div>
+      </div>
+    </div>
+    <div class="testi-card reveal">
+      <div class="testi-stars">★★★★★</div>
+      <p class="testi-text">"Cảm giác như đang cầm một món quà. Cuốn sách viết thật, không hoa mỹ, không phô trương — đúng những gì tôi cần nghe."</p>
+      <div class="testi-author">
+        <div class="testi-avatar">👩</div>
+        <div><div class="testi-name">Bảo Châu</div><div class="testi-role">Content Creator</div></div>
+      </div>
+    </div>
+    <div class="testi-card reveal">
+      <div class="testi-stars">★★★★★</div>
+      <p class="testi-text">"Viết bằng cả những lần vấp ngã thật. Không phải lý thuyết copy từ sách nước ngoài — tôi thấy bóng dáng mình trong từng câu chuyện."</p>
+      <div class="testi-author">
+        <div class="testi-avatar">👩</div>
+        <div><div class="testi-name">Hiền Nguyễn</div><div class="testi-role">Freelancer</div></div>
+      </div>
+    </div>
+    <div class="testi-card reveal">
+      <div class="testi-stars">★★★★★</div>
+      <p class="testi-text">"Đúng y hệt tôi của mấy năm về trước. Ước gì có cuốn sách này sớm hơn — đã tiết kiệm được rất nhiều thời gian và tiền bạc."</p>
+      <div class="testi-author">
+        <div class="testi-avatar">👨</div>
+        <div><div class="testi-name">Lâm Lê</div><div class="testi-role">Digital Marketer</div></div>
+      </div>
+    </div>
+    <div class="testi-card reveal">
+      <div class="testi-stars">★★★★★</div>
+      <p class="testi-text">"Lần đầu tôi nhìn thấy một hướng đi rõ ràng cho affiliate + AI. Không mơ hồ, không chung chung — có thể áp dụng ngay."</p>
+      <div class="testi-author">
+        <div class="testi-avatar">👩</div>
+        <div><div class="testi-name">Lê Nhung</div><div class="testi-role">Online Business Owner</div></div>
+      </div>
+    </div>
+    <div class="testi-card reveal">
+      <div class="testi-stars">★★★★★</div>
+      <p class="testi-text">"Quá đồng cảm. Phong viết như hiểu hết những gì người làm affiliate đang vật lộn mỗi ngày. Rất xứng đáng với từng đồng bỏ ra."</p>
+      <div class="testi-author">
+        <div class="testi-avatar">👩</div>
+        <div><div class="testi-name">Mai Phương</div><div class="testi-role">Affiliate Marketer</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BONUSES -->
+<section class="bonuses-section" id="bonuses">
+  <div class="center reveal">
+    <span class="section-label">Quà Tặng Kèm</span>
+    <h2 class="section-title">Đặt sách hôm nay, nhận thêm <span class="accent">5 Bonus</span></h2>
+    <p class="section-desc">Tổng giá trị bonus: <strong style="color:var(--gold)">2.681.000đ</strong> — tất cả miễn phí trong giai đoạn ra mắt</p>
+  </div>
+  <div class="bonuses-list">
+    <div class="bonus-item reveal">
+      <div class="bonus-num">1</div>
+      <div class="bonus-info">
+        <div class="bonus-name">🎓 Unlock 5 Learning Combos</div>
+        <div class="bonus-desc">Bộ tài liệu học sâu kết hợp AI + Affiliate theo từng giai đoạn phát triển</div>
+      </div>
+      <div class="bonus-value">
+        <div class="bonus-original">1.189.000đ</div>
+        <div class="bonus-free">MIỄN PHÍ</div>
+      </div>
+    </div>
+    <div class="bonus-item reveal">
+      <div class="bonus-num">2</div>
+      <div class="bonus-info">
+        <div class="bonus-name">📋 Kho Tài Nguyên 15 Trang</div>
+        <div class="bonus-desc">Danh sách đầy đủ công cụ AI, template prompt và nguồn tài nguyên thực chiến</div>
+      </div>
+      <div class="bonus-value">
+        <div class="bonus-original">197.000đ</div>
+        <div class="bonus-free">MIỄN PHÍ</div>
+      </div>
+    </div>
+    <div class="bonus-item reveal">
+      <div class="bonus-num">3</div>
+      <div class="bonus-info">
+        <div class="bonus-name">💬 Cộng Đồng Q&amp;A Trực Tiếp</div>
+        <div class="bonus-desc">Tham gia nhóm độc quyền — hỏi đáp trực tiếp, chia sẻ case study thực tế</div>
+      </div>
+      <div class="bonus-value">
+        <div class="bonus-original">500.000đ</div>
+        <div class="bonus-free">MIỄN PHÍ</div>
+      </div>
+    </div>
+    <div class="bonus-item reveal">
+      <div class="bonus-num">4</div>
+      <div class="bonus-info">
+        <div class="bonus-name">📘 Sách Đầy Đủ + Workbook</div>
+        <div class="bonus-desc">Bản PDF hoàn chỉnh kèm workbook thực hành để áp dụng từng chương</div>
+      </div>
+      <div class="bonus-value">
+        <div class="bonus-original">397.000đ</div>
+        <div class="bonus-free">MIỄN PHÍ</div>
+      </div>
+    </div>
+    <div class="bonus-item reveal">
+      <div class="bonus-num">5</div>
+      <div class="bonus-info">
+        <div class="bonus-name">🏗️ Framework Tạo Sách</div>
+        <div class="bonus-desc">Hệ thống để bạn tự tạo ra sản phẩm số của riêng mình — bước tiếp theo sau affiliate</div>
+      </div>
+      <div class="bonus-value">
+        <div class="bonus-original">597.000đ</div>
+        <div class="bonus-free">MIỄN PHÍ</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section class="pricing-section" id="pricing">
+  <div class="center reveal">
+    <span class="section-label">Đầu Tư</span>
+    <h2 class="section-title">Một lần đầu tư, <span class="accent">thay đổi hướng đi</span></h2>
+  </div>
+  <div class="pricing-card reveal">
+    <div class="pricing-badge">🚀 Giá Ra Mắt</div>
+    <div class="pricing-product">📘 Ebook · 5 Chương Đầy Đủ</div>
+    <div class="pricing-name">Mật Mã Tự Do — Affiliate x AI</div>
+    <div class="pricing-amount">
+      <span class="pricing-current">686.000đ</span>
+      <span class="pricing-original">999.000đ</span>
+    </div>
+    <div class="pricing-save">✓ Tiết kiệm 313.000đ so với giá gốc</div>
+    <div class="pricing-includes">
+      <p>5 Chương Ebook đầy đủ (PDF)</p>
+      <p>Workbook thực hành đi kèm</p>
+      <p>5 Bonus trị giá 2.681.000đ</p>
+      <p>Cập nhật nội dung trọn đời</p>
+      <p>Giao hàng qua Email trong 24h</p>
+      <p>Hỗ trợ trực tiếp từ tác giả</p>
+    </div>
+    <button class="btn-primary pricing-cta" onclick="openOrder(event)">🔓 MỞ KHÓA NGAY</button>
+    <p class="pricing-guarantee"><span>🛡️</span> Cam kết hoàn tiền 100% trong 7 ngày · Không hỏi lý do</p>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq-section" id="faq">
+  <div class="center reveal">
+    <span class="section-label">FAQ</span>
+    <h2 class="section-title">Câu hỏi <span class="accent">thường gặp</span></h2>
+  </div>
+  <div class="faq-list reveal">
+    <div class="faq-item">
+      <div class="faq-q" onclick="toggleFaq(this)">
+        Tôi là người mới, có đọc được không?
+        <span class="faq-icon">+</span>
+      </div>
+      <div class="faq-a">Hoàn toàn được. Sách viết cho người chưa có kinh nghiệm affiliate lẫn người đã làm nhưng chưa ra kết quả. Ngôn ngữ thực tế, không hàn lâm.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q" onclick="toggleFaq(this)">
+        Cần vốn bao nhiêu để bắt đầu?
+        <span class="faq-icon">+</span>
+      </div>
+      <div class="faq-a">Không có con số cụ thể — sách sẽ giúp bạn hiểu cách phân bổ vốn hợp lý theo từng giai đoạn. Có thể bắt đầu với ngân sách rất nhỏ nếu áp dụng đúng chiến lược.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q" onclick="toggleFaq(this)">
+        Tôi nhận sách qua đâu?
+        <span class="faq-icon">+</span>
+      </div>
+      <div class="faq-a">Sách sẽ được gửi qua email dưới dạng file PDF trong vòng 24 giờ sau khi xác nhận thanh toán. Kiểm tra cả hộp thư spam nếu chưa thấy.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q" onclick="toggleFaq(this)">
+        Chính sách hoàn tiền như thế nào?
+        <span class="faq-icon">+</span>
+      </div>
+      <div class="faq-a">Hoàn tiền 100% trong 7 ngày kể từ ngày đặt mua, không hỏi lý do. Liên hệ email là được xử lý trong vòng 24h.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q" onclick="toggleFaq(this)">
+        Tôi cần dùng AI tool nào?
+        <span class="faq-icon">+</span>
+      </div>
+      <div class="faq-a">Sách thiết kế theo hướng tool-agnostic — tập trung vào ChatGPT và Claude nhưng áp dụng được với bất kỳ AI nào. Không cần đăng ký thêm gì đặc biệt.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q" onclick="toggleFaq(this)">
+        Bonus có giới hạn thời gian không?
+        <span class="faq-icon">+</span>
+      </div>
+      <div class="faq-a">Cộng đồng Q&A có hiệu lực 6 tháng. Các tài liệu, template và workbook là vĩnh viễn — tải về dùng mãi mãi.</div>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="cta-section">
+  <div class="reveal">
+    <span class="section-label">Bắt Đầu Ngay</span>
+    <h2 class="section-title">Xây hệ thống Affiliate AI<br/><span class="accent">của bạn hôm nay</span></h2>
+    <p class="section-desc">"Mỗi ngày không có hệ thống là một ngày bạn đang làm việc — thay vì để hệ thống làm việc cho bạn."</p>
+    <div class="cta-actions">
+      <button class="btn-primary" style="font-size:1.1rem;padding:18px 48px;" onclick="openOrder(event)">🔓 Mở Khóa Ngay — 686.000đ</button>
+    </div>
+    <p style="margin-top:16px;font-size:0.82rem;color:var(--text3);">🛡️ Hoàn tiền 100% trong 7 ngày · 📧 Nhận ngay sau khi đặt</p>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-logo">✦ AI Tinh Gọn · Mật Mã Tự Do</div>
+  <div class="footer-links">
+    <a href="#">Chính sách bảo mật</a>
+    <a href="#">Điều khoản sử dụng</a>
+    <a href="#">Chính sách hoàn tiền</a>
+    <a href="mailto:traderstinhgon@gmail.com">Liên hệ</a>
+  </div>
+  <div class="footer-copy">© 2026 VÕ MINH THƠ · AI Tinh Gọn — Mật Mã Tự Do | traderstinhgon@gmail.com</div>
+</footer>
+
+<!-- ORDER MODAL -->
+<div class="modal-overlay" id="orderModal">
+  <div class="modal">
+    <button class="modal-close" onclick="closeModal('orderModal')">×</button>
+
+    <!-- Step 1: Form -->
+    <div id="step1">
+      <h2>🔓 Đặt Mua Ngay</h2>
+      <p class="modal-sub">Điền thông tin để nhận sách qua Email trong 24h</p>
+      <div class="form-group">
+        <label>Họ và tên *</label>
+        <input type="text" id="fullName" placeholder="Nguyễn Văn A" />
+      </div>
+      <div class="form-group">
+        <label>Email *</label>
+        <input type="email" id="email" placeholder="email@example.com" />
+      </div>
+      <div class="form-group">
+        <label>Số điện thoại</label>
+        <input type="tel" id="phone" placeholder="09xxxxxxxx" />
+      </div>
+      <div class="order-summary">
+        <div class="order-row">
+          <span>Mật Mã Tự Do — Ebook</span>
+          <span class="original">999.000đ</span>
+        </div>
+        <div class="order-row">
+          <span>Giảm giá ra mắt</span>
+          <span style="color:var(--green)">-313.000đ</span>
+        </div>
+        <div class="order-row">
+          <span>5 Bonus kèm theo</span>
+          <span style="color:var(--green)">MIỄN PHÍ</span>
+        </div>
+        <div class="order-row total">
+          <span>Tổng cộng</span>
+          <span class="price">686.000đ</span>
+        </div>
+      </div>
+      <button class="btn-primary" style="width:100%;padding:16px;" onclick="goToPayment()">Tiếp tục → Thanh toán</button>
+      <p class="pricing-guarantee" style="margin-top:12px;"><span>🛡️</span> Hoàn tiền 100% trong 7 ngày</p>
+    </div>
+
+    <!-- Step 2: Payment -->
+    <div id="step2" class="payment-section">
+      <h2>💳 Thanh Toán</h2>
+      <p class="modal-sub">Chuyển khoản theo thông tin bên dưới</p>
+      <div class="bank-info">
+        <div class="bank-row">
+          <span class="bank-label">Ngân hàng</span>
+          <span class="bank-value" style="color:#007B40;font-weight:800;">VPBank</span>
+        </div>
+        <div class="bank-row">
+          <span class="bank-label">Số tài khoản</span>
+          <span class="bank-value" id="bankAccNum">0979697312</span>
+          <button class="copy-btn" onclick="copyText('bankAccNum')">Copy</button>
+        </div>
+        <div class="bank-row">
+          <span class="bank-label">Chủ tài khoản</span>
+          <span class="bank-value">VO MINH THO</span>
+        </div>
+        <div class="bank-row">
+          <span class="bank-label">Số tiền</span>
+          <span class="bank-value" style="color:var(--gold)">686.000đ</span>
+        </div>
+        <div class="bank-row">
+          <span class="bank-label">Nội dung CK</span>
+          <span class="bank-value" id="transferContent">AITINHGON</span>
+          <button class="copy-btn" onclick="copyText('transferContent')">Copy</button>
+        </div>
+      </div>
+      <div class="qr-box">
+        <img
+          src="https://img.vietqr.io/image/VPB-0979697312-compact2.png?amount=686000&addInfo=AITINHGON&accountName=VO%20MINH%20THO"
+          alt="QR VPBank - VÕ MINH THƠ"
+          style="width:200px;height:200px;display:block;margin:0 auto;border-radius:4px;"
+          onerror="this.outerHTML='<div style=\'width:200px;height:200px;background:#f0f0f0;display:flex;align-items:center;justify-content:center;margin:0 auto;border-radius:4px;font-size:0.75rem;color:#888;text-align:center;\'>📱 QR Code<br/>VPBank</div>'"
+        />
+        <p style="font-size:0.75rem;color:#888;margin-top:8px;">Quét mã QR để thanh toán nhanh · VPBank</p>
+      </div>
+      <p class="payment-note">
+        📌 Sau khi chuyển khoản, sách sẽ được gửi đến email của bạn trong vòng <strong>24 giờ</strong>.<br/>
+        Kiểm tra cả hộp thư <strong>Spam/Junk</strong> nếu chưa thấy.
+      </p>
+      <button class="btn-primary" style="width:100%;padding:16px;margin-top:20px;" onclick="confirmPayment()">✅ Tôi Đã Chuyển Khoản Xong</button>
+    </div>
+  </div>
+</div>
+
+<!-- SUCCESS MODAL -->
+<div class="modal-overlay" id="successModal">
+  <div class="modal success-modal">
+    <button class="modal-close" onclick="closeModal('successModal')">×</button>
+    <span class="success-icon">🎉</span>
+    <h2>Thanh Toán Thành Công!</h2>
+    <p>Cảm ơn bạn đã tin tưởng. Sách <strong>Mật Mã Tự Do</strong> sẽ được gửi đến email của bạn trong vòng <strong>24 giờ</strong>.</p>
+    <p>Kiểm tra cả hộp thư <strong>Spam/Junk</strong> nếu chưa thấy sau 24h. Mọi thắc mắc liên hệ: <strong>traderstinhgon@gmail.com</strong></p>
+    <button class="btn-primary" style="width:100%;padding:16px;" onclick="closeModal('successModal')">Đóng</button>
+  </div>
+</div>
+
+<!-- TOAST -->
+<div class="toast" id="toast">Đã copy!</div>
+
+<script>
+  // Scroll reveal
+  const reveals = document.querySelectorAll('.reveal');
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); } });
+  }, { threshold: 0.1 });
+  reveals.forEach(r => observer.observe(r));
+
+  // FAQ accordion
+  function toggleFaq(el) {
+    const item = el.parentElement;
+    const isOpen = item.classList.contains('open');
+    document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('open'));
+    if (!isOpen) item.classList.add('open');
+  }
+
+  // Modal
+  function openOrder(e) {
+    e.preventDefault();
+    document.getElementById('orderModal').classList.add('active');
+    document.body.style.overflow = 'hidden';
+  }
+  function closeModal(id) {
+    document.getElementById(id).classList.remove('active');
+    document.body.style.overflow = '';
+    if (id === 'orderModal') {
+      document.getElementById('step1').style.display = 'block';
+      document.getElementById('step2').classList.remove('active');
+    }
+  }
+  document.querySelectorAll('.modal-overlay').forEach(overlay => {
+    overlay.addEventListener('click', e => {
+      if (e.target === overlay) closeModal(overlay.id);
+    });
+  });
+
+  function goToPayment() {
+    const name = document.getElementById('fullName').value.trim();
+    const email = document.getElementById('email').value.trim();
+    if (!name) { alert('Vui lòng nhập họ và tên.'); return; }
+    if (!email || !email.includes('@')) { alert('Vui lòng nhập email hợp lệ.'); return; }
+    document.getElementById('transferContent').textContent = 'AITINHGON ' + email;
+    document.getElementById('step1').style.display = 'none';
+    document.getElementById('step2').classList.add('active');
+  }
+
+  function confirmPayment() {
+    closeModal('orderModal');
+    document.getElementById('successModal').classList.add('active');
+    document.body.style.overflow = 'hidden';
+  }
+
+  // Copy to clipboard
+  function copyText(id) {
+    const text = document.getElementById(id).textContent;
+    navigator.clipboard.writeText(text).then(() => showToast('Đã copy: ' + text));
+  }
+  function showToast(msg) {
+    const t = document.getElementById('toast');
+    t.textContent = msg;
+    t.classList.add('show');
+    setTimeout(() => t.classList.remove('show'), 2500);
+  }
+
+  // Keyboard shortcut ESC
+  document.addEventListener('keydown', e => {
+    if (e.key === 'Escape') {
+      document.querySelectorAll('.modal-overlay.active').forEach(m => closeModal(m.id));
+    }
+  });
+</script>
+</body>
+</html>
